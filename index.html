@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>钢铁外贸网站搭建实操课（零基础）</title>
+  <style>
+    body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif;background:#0b1020;color:#eaf0ff;line-height:1.75}
+    .wrap{max-width:980px;margin:auto;padding:28px 18px 80px}
+    h1,h2,h3{line-height:1.35}
+    h1{font-size:34px;margin-bottom:8px}
+    h2{margin-top:34px;border-left:4px solid #67e8f9;padding-left:10px}
+    .card{background:#121a33;border:1px solid #26345e;border-radius:14px;padding:16px 18px;margin:12px 0}
+    code{background:#1a2448;padding:2px 6px;border-radius:6px}
+    .ok{color:#86efac}.warn{color:#fbbf24}.bad{color:#fca5a5}
+    ul,ol{padding-left:22px}
+    .small{color:#9fb0d9;font-size:14px}
+  </style>
+</head>
+<body><div class="wrap">
+  <h1>钢铁外贸网站搭建实操课（零基础）</h1>
+  <div class="small">目标：学员跟着做，2~4小时上线一个可获客网站（含 WhatsApp、SEO、博客）</div>
+
+  <div class="card">
+    <b>你将完成：</b>
+    <ol>
+      <li>WordPress网站搭建</li>
+      <li>钢铁产品展示页（10个）</li>
+      <li>WhatsApp询盘按钮</li>
+      <li>SEO插件配置（Rank Math）</li>
+      <li>博客文章系统（可持续获客）</li>
+      <li>验收与上线清单</li>
+    </ol>
+  </div>
+
+  <h2>第0步：课前准备（必须先做）</h2>
+  <div class="card">
+    <ol>
+      <li>准备域名（建议 <code>.com</code>）</li>
+      <li>购买主机（支持 WordPress 一键安装）</li>
+      <li>准备 WhatsApp 号码（国际格式，如 +86...）</li>
+      <li>准备资料：Logo、工厂图、证书图、产品图（每类至少3张）</li>
+      <li>准备公司英文介绍 150~300 字</li>
+    </ol>
+  </div>
+
+  <h2>第1步：安装 WordPress（新手逐步）</h2>
+  <div class="card">
+    <ol>
+      <li>登录你的主机后台（cPanel / 宝塔 / 云平台控制台）</li>
+      <li>找到 <b>WordPress / Softaculous</b> 安装入口</li>
+      <li>点击安装，选择域名（比如 <code>yourdomain.com</code>）</li>
+      <li>网站标题先写：<code>Company Name Steel Export</code></li>
+      <li>设置管理员账号密码，记下来</li>
+      <li>安装完成后访问：<code>https://你的域名/wp-admin</code></li>
+    </ol>
+    <p class="warn">常见问题：打不开后台？检查域名解析是否生效（可能等10~30分钟）。</p>
+  </div>
+
+  <h2>第2步：安装主题和插件</h2>
+  <div class="card">
+    <h3>2.1 安装主题 Astra</h3>
+    <ol>
+      <li>后台左侧：<b>外观 → 主题 → 添加主题</b></li>
+      <li>搜索 <code>Astra</code>，安装并启用</li>
+    </ol>
+    <h3>2.2 安装必备插件（免费）</h3>
+    <ol>
+      <li><b>插件 → 安装插件</b>，依次搜索安装并启用：</li>
+      <li>Rank Math SEO</li>
+      <li>WPForms Lite</li>
+      <li>Click to Chat（WhatsApp）</li>
+      <li>LiteSpeed Cache</li>
+      <li>Site Kit by Google</li>
+      <li>UpdraftPlus</li>
+    </ol>
+  </div>
+
+  <h2>第3步：创建网站结构（照抄）</h2>
+  <div class="card">
+    <p>后台：<b>页面 → 新建页面</b>，新建以下页面：</p>
+    <ul>
+      <li>Home（首页）</li>
+      <li>Products（产品中心）</li>
+      <li>About Us（关于我们）</li>
+      <li>Certificates（证书）</li>
+      <li>Blog（博客）</li>
+      <li>Contact（联系我们）</li>
+    </ul>
+    <p>后台：<b>外观 → 菜单</b>，把这些页面加进主菜单。</p>
+  </div>
+
+  <h2>第4步：配置 WhatsApp 询盘按钮</h2>
+  <div class="card">
+    <ol>
+      <li>左侧找到 <b>Click to Chat</b></li>
+      <li>填手机号（国际格式，不要空格）</li>
+      <li>预设消息填入：</li>
+    </ol>
+    <p><code>Hello, I need steel quotation for [product], thickness [x], qty [x], destination [port].</code></p>
+    <ol start="4">
+      <li>显示位置选：Right Bottom（右下角）</li>
+      <li>保存并到前台刷新检查按钮是否可点</li>
+    </ol>
+  </div>
+
+  <h2>第5步：产品页实操（学员重点）</h2>
+  <div class="card">
+    <p>每个产品页必须有 8 个模块：</p>
+    <ol>
+      <li>产品名称（英文）</li>
+      <li>产品主图 + 细节图</li>
+      <li>规格参数（厚度、宽度、材质、标准）</li>
+      <li>应用场景</li>
+      <li>包装与交期</li>
+      <li>质检与证书</li>
+      <li>FAQ（3~5问）</li>
+      <li>询盘按钮（Get Quote + WhatsApp）</li>
+    </ol>
+    <p>建议先做这10个产品：GI Coil, PPGI, PPGL, HRC, CRC, Steel Pipe, Rebar, Checkered Plate, Galvalume, Roofing Sheet。</p>
+  </div>
+
+  <h2>第6步：SEO 插件 Rank Math 逐步设置</h2>
+  <div class="card">
+    <ol>
+      <li>进入 Rank Math Setup Wizard（向导）</li>
+      <li>站点类型选：Business / Other Business</li>
+      <li>开启 XML Sitemap</li>
+      <li>每个页面编辑时填写：SEO Title + Meta Description</li>
+      <li>固定链接设置：<b>设置 → 固定链接 → 文章名</b></li>
+    </ol>
+    <p><b>首页SEO示例：</b></p>
+    <p>Title: <code>China Steel Supplier | GI, PPGI, Steel Pipe Exporter</code></p>
+    <p>Description: <code>Reliable China steel exporter for GI/PPGI coils, steel pipes and customized solutions. Fast delivery, global shipping.</code></p>
+  </div>
+
+  <h2>第7步：博客系统（可持续获客）</h2>
+  <div class="card">
+    <ol>
+      <li>后台：<b>文章 → 分类目录</b>，建立分类：Market, Product Guide, Import Tips</li>
+      <li>每周发布2~3篇，优先写采购关键词</li>
+      <li>文章结尾统一加 CTA：<code>Contact us on WhatsApp for latest quote.</code></li>
+    </ol>
+    <p><b>首批选题（直接用）：</b></p>
+    <ul>
+      <li>PPGI vs GI: What’s the Difference?</li>
+      <li>How to Import Steel from China in 2026?</li>
+      <li>Top 7 Steel Coil Quality Checks Before Shipment</li>
+    </ul>
+  </div>
+
+  <h2>第8步：Google 收录（必须）</h2>
+  <div class="card">
+    <ol>
+      <li>注册 Google Search Console</li>
+      <li>添加你的域名并完成验证</li>
+      <li>提交站点地图：<code>https://你的域名/sitemap_index.xml</code></li>
+      <li>等待收录后观察关键词变化</li>
+    </ol>
+  </div>
+
+  <h2>第9步：验收清单（结课标准）</h2>
+  <div class="card">
+    <ul>
+      <li class="ok">☑ 首页可打开，加载速度正常</li>
+      <li class="ok">☑ WhatsApp按钮可跳转</li>
+      <li class="ok">☑ 至少10个产品页完成</li>
+      <li class="ok">☑ 至少3篇博客已发布</li>
+      <li class="ok">☑ SEO标题和描述已填</li>
+      <li class="ok">☑ Sitemap已提交Google</li>
+    </ul>
+  </div>
+
+  <h2>附录A：询盘表单字段模板</h2>
+  <div class="card">
+    <p>Name / Email / Country / Product / Thickness / Width / Quantity / Destination Port / Incoterm</p>
+  </div>
+
+  <h2>附录B：学员最常见报错与处理</h2>
+  <div class="card">
+    <ul>
+      <li><b>插件装不上：</b>主机 PHP 版本太低，切到 8.0+ </li>
+      <li><b>网站样式错乱：</b>清缓存（LiteSpeed + 浏览器）</li>
+      <li><b>WhatsApp打不开：</b>检查手机号国际格式</li>
+      <li><b>SEO没效果：</b>坚持发文 4~8 周才会明显</li>
+    </ul>
+  </div>
+
+  <div class="small">版本：v1.0 · 适合外贸新手教学/企业内训</div>
+</div></body></html>
